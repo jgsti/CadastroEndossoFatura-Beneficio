@@ -99,7 +99,7 @@
       <AssemblyReference>System.Linq.Queryable</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="ExtracaoKit_Bradesco" sap:VirtualizedContainerService.HintSize="1040,6322" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="ExtracaoKit_Bradesco" sap:VirtualizedContainerService.HintSize="1405,6418" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:Double" Name="iofNumero" />
       <Variable x:TypeArguments="x:Double" Name="valorDocumento" />
@@ -124,11 +124,7 @@
       <Variable x:TypeArguments="x:String" Name="suc" />
       <Variable x:TypeArguments="x:String" Name="texto" />
       <Variable x:TypeArguments="x:String" Name="caminhoPdf" />
-      <Variable x:TypeArguments="x:Boolean" Name="ehBoletoPuro">
-        <Variable.Default>
-          <Literal x:TypeArguments="x:Boolean" />
-        </Variable.Default>
-      </Variable>
+      <Variable x:TypeArguments="x:Boolean" Default="False" Name="ehBoletoPuro" />
     </Sequence.Variables>
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -207,7 +203,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </Assign>
-    <If sap:VirtualizedContainerService.HintSize="524,6071" sap2010:WorkflowViewState.IdRef="If_1">
+    <If sap:VirtualizedContainerService.HintSize="524,6167" sap2010:WorkflowViewState.IdRef="If_1">
       <If.Condition>
         <InArgument x:TypeArguments="x:Boolean">
           <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_6">string.IsNullOrEmpty(caminhoPdf)</CSharpValue>
@@ -261,7 +257,7 @@
         </Sequence>
       </If.Then>
       <If.Else>
-        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="522,5776" sap2010:WorkflowViewState.IdRef="Sequence_3">
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="522,5840" sap2010:WorkflowViewState.IdRef="Sequence_3">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -303,14 +299,14 @@
               <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_81">"Bradesco layout | ehBoletoPuro=" + ehBoletoPuro + " | len=" + (texto != null ? texto.Length : 0)</CSharpValue>
             </InArgument>
           </WriteLine>
-          <If sap:VirtualizedContainerService.HintSize="488,5294" sap2010:WorkflowViewState.IdRef="If_4">
+          <If sap:VirtualizedContainerService.HintSize="488,5358" sap2010:WorkflowViewState.IdRef="If_4">
             <If.Condition>
               <InArgument x:TypeArguments="x:Boolean">
                 <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_82">ehBoletoPuro</CSharpValue>
               </InArgument>
             </If.Condition>
             <If.Then>
-              <Sequence DisplayName="Then EXTRAÇÃO BOLETO PURO" sap:VirtualizedContainerService.HintSize="486,3745" sap2010:WorkflowViewState.IdRef="Sequence_8">
+              <Sequence DisplayName="Then EXTRAÇÃO BOLETO PURO" sap:VirtualizedContainerService.HintSize="486,3777" sap2010:WorkflowViewState.IdRef="Sequence_8">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -440,39 +436,7 @@
                   </Assign.To>
                   <Assign.Value>
                     <InArgument x:TypeArguments="x:String">
-                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_114" xml:space="preserve">!string.IsNullOrEmpty(
-  Regex.Match(texto ?? "", @"Vencimento[\s\r\n]{0,40}(\d{2}/\d{2}/\d{4})", RegexOptions.IgnoreCase).Groups[1].Value)
-  ? Regex.Match(texto ?? "", @"Vencimento[\s\r\n]{0,40}(\d{2}/\d{2}/\d{4})", RegexOptions.IgnoreCase).Groups[1].Value
-  : (
-      !string.IsNullOrEmpty(
-        Regex.Match(texto ?? "", @"(\d{2}/\d{2}/\d{4})[\s\r\n]{0,40}Vencimento", RegexOptions.IgnoreCase).Groups[1].Value)
-        ? Regex.Match(texto ?? "", @"(\d{2}/\d{2}/\d{4})[\s\r\n]{0,40}Vencimento", RegexOptions.IgnoreCase).Groups[1].Value
-        : (
-            Regex.Match(
-              System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""),
-              @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{4})",
-              RegexOptions.IgnoreCase
-            ).Success
-              ? Regex.Match(
-                    System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""),
-                    @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{4})",
-                    RegexOptions.IgnoreCase
-                  ).Groups[1].Value
-                + "/"
-                + Regex.Match(
-                    System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""),
-                    @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{4})",
-                    RegexOptions.IgnoreCase
-                  ).Groups[2].Value
-                + "/"
-                + Regex.Match(
-                    System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""),
-                    @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{4})",
-                    RegexOptions.IgnoreCase
-                  ).Groups[3].Value
-              : ""
-          )
-    )</CSharpValue>
+                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_115">(string.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Match(texto ?? "", @"Vencimento[\s\r\n:]{0,40}?(\d{2}/\d{2}/\d{4})", System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value) ? (string.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Match(texto ?? "", @"(\d{2}/\d{2}/\d{4})[\s\r\n]{0,40}?Vencimento", System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value) ? (System.Text.RegularExpressions.Regex.Match(System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""), @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{2,4})", System.Text.RegularExpressions.RegexOptions.IgnoreCase).Success ? System.Text.RegularExpressions.Regex.Match(System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""), @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{2,4})", System.Text.RegularExpressions.RegexOptions.IgnoreCase).Groups[1].Value + "/" + System.Text.RegularExpressions.Regex.Match(System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""), @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{2,4})", System.Text.RegularExpressions.RegexOptions.IgnoreCase).Groups[2].Value + "/" + (System.Text.RegularExpressions.Regex.Match(System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""), @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{2,4})", System.Text.RegularExpressions.RegexOptions.IgnoreCase).Groups[3].Value.Length == 2 ? "20" + System.Text.RegularExpressions.Regex.Match(System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""), @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{2,4})", System.Text.RegularExpressions.RegexOptions.IgnoreCase).Groups[3].Value : System.Text.RegularExpressions.Regex.Match(System.IO.Path.GetFileNameWithoutExtension(caminhoPdf ?? ""), @"venc[_\s\-]*(\d{2})[./\-](\d{2})[./\-](\d{2,4})", System.Text.RegularExpressions.RegexOptions.IgnoreCase).Groups[3].Value) : "") : System.Text.RegularExpressions.Regex.Match(texto ?? "", @"(\d{2}/\d{2}/\d{4})[\s\r\n]{0,40}?Vencimento", System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value) : System.Text.RegularExpressions.Regex.Match(texto ?? "", @"Vencimento[\s\r\n:]{0,40}?(\d{2}/\d{2}/\d{4})", System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value)</CSharpValue>
                     </InArgument>
                   </Assign.Value>
                   <sap:WorkflowViewStateService.ViewState>
@@ -685,7 +649,7 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </Assign>
-                <If sap:VirtualizedContainerService.HintSize="452,880" sap2010:WorkflowViewState.IdRef="If_5">
+                <If sap:VirtualizedContainerService.HintSize="452,912" sap2010:WorkflowViewState.IdRef="If_5">
                   <If.Condition>
                     <InArgument x:TypeArguments="x:Boolean">
                       <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_99" xml:space="preserve">string.IsNullOrEmpty(apoliceSaude)
