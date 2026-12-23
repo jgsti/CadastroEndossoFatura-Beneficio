@@ -138,7 +138,7 @@
       <AssemblyReference>System.Linq.AsyncEnumerable</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="CadastrarEndosso" sap:VirtualizedContainerService.HintSize="1355,9212" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="CadastrarEndosso" sap:VirtualizedContainerService.HintSize="965,9590" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="percComBase" />
     </Sequence.Variables>
@@ -147,13 +147,13 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Quiver - Sistema para Corretora de Seg" sap:VirtualizedContainerService.HintSize="832,9189" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" ScopeGuid="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V2" WindowResize="Maximize">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Quiver - Sistema para Corretora de Seg" sap:VirtualizedContainerService.HintSize="832,9567" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" ScopeGuid="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V2" WindowResize="Maximize">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="830,8994" sap2010:WorkflowViewState.IdRef="Sequence_4">
+          <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="830,9372" sap2010:WorkflowViewState.IdRef="Sequence_4">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1024,20 +1024,20 @@
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
             </uix:NCheckState>
-            <If sap:VirtualizedContainerService.HintSize="796,5717" sap2010:WorkflowViewState.IdRef="If_2">
+            <If sap:VirtualizedContainerService.HintSize="796,6095" sap2010:WorkflowViewState.IdRef="If_2">
               <If.Condition>
                 <InArgument x:TypeArguments="x:Boolean">
                   <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_96">sucesso == true</CSharpValue>
                 </InArgument>
               </If.Condition>
               <If.Then>
-                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="794,5465" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="794,5843" sap2010:WorkflowViewState.IdRef="Sequence_37">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="760,5405" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+                  <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="760,5783" sap2010:WorkflowViewState.IdRef="TryCatch_1">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1045,15 +1045,15 @@
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                     <TryCatch.Try>
-                      <Sequence DisplayName="Tentar" sap:VirtualizedContainerService.HintSize="758,4788" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                      <Sequence DisplayName="Tentar" sap:VirtualizedContainerService.HintSize="758,5166" sap2010:WorkflowViewState.IdRef="Sequence_21">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <uix:NCheckState DisplayName="Check App State 'Nº controle do documento'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="724,4728" sap2010:WorkflowViewState.IdRef="NCheckState_14" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                        <uix:NCheckState DisplayName="Check App State 'Nº controle do documento'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="724,5106" sap2010:WorkflowViewState.IdRef="NCheckState_14" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                           <uix:NCheckState.IfExists>
-                            <Sequence DisplayName="Destino aparece" sap:VirtualizedContainerService.HintSize="722,222" sap2010:WorkflowViewState.IdRef="Sequence_46">
+                            <Sequence DisplayName="Destino aparece" sap:VirtualizedContainerService.HintSize="686,222" sap2010:WorkflowViewState.IdRef="Sequence_46">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1106,13 +1106,13 @@
                             </Sequence>
                           </uix:NCheckState.IfExists>
                           <uix:NCheckState.IfNotExists>
-                            <Sequence DisplayName="Destino não aparece" sap:VirtualizedContainerService.HintSize="722,4170" sap2010:WorkflowViewState.IdRef="Sequence_47">
+                            <Sequence DisplayName="Destino não aparece" sap:VirtualizedContainerService.HintSize="686,4548" sap2010:WorkflowViewState.IdRef="Sequence_47">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'I'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NClick_126" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'I'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_126" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NClick.Target>
                                   <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="9tce2eESQE-TYmr5OjEIEg" DesignTimeRectangle="13, 515, 55, 55" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl parentid='trNovoEndosso' tag='I' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl parentid='trNovoEndosso' tag='I' type='' class='icon icon-plus icon-hc-2x' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="14e8b965-56b0-4ebf-b16f-bcebdfbc38ea" InformativeScreenshot="e17cc857113112ef4cc51419d7f075e2.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/bggykITTBUW7uhDcJIkzzQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                     <uix:TargetAnchorable.PointOffset>
@@ -1127,7 +1127,7 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </uix:NClick>
-                              <uix:NSelectItem DisplayName="Select Item 'SPAN'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NSelectItem_4" Item="FATURA" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NSelectItem DisplayName="Select Item 'SPAN'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NSelectItem_4" Item="FATURA" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NSelectItem.Items>
                                   <scg:List x:TypeArguments="x:String" Capacity="8">
                                     <x:String>ENDOSSO Cancelamento Com Restituição</x:String>
@@ -1154,7 +1154,7 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </uix:NSelectItem>
-                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '×'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NClick_127" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '×'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_127" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NClick.Target>
                                   <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="c0ugMfju1UGDyjsZU5nl3Q" DesignTimeRectangle="667, 454, 675, 30" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl aria-role='textbox' parentid='DIVDocumento_SubTipo' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl aria-role='textbox' parentid='DIVDocumento_SubTipo' tag='SPAN' type='' class='select2-selection__rendered' aaname='' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='×' /&gt;" Guid="1a481a8a-35b8-452b-a868-761e5d236310" InformativeScreenshot="d17bb3a986d3b3e2658bb023e4146a27.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/FBelZR1750q6LWmUMTNf9g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                     <uix:TargetAnchorable.PointOffset>
@@ -1168,7 +1168,7 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </uix:NClick>
-                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'FATURA MENSAL'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NClick_128" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'FATURA MENSAL'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_128" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NClick.Target>
                                   <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="Vj1SdYGwj0WxKNhuVkjiCw" DesignTimeRectangle="662, 569, 685, 30" DesignTimeScaleFactor="1" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl aria-role='treeitem' idx='3' tag='LI' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl aria-role='treeitem' type='' tag='LI' class='select2-results__option' aaname='FATURA MENSAL' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='FATURA MENSAL' /&gt;" Guid="704e4d9a-ea19-44dc-8af4-a91b9a10a6f8" InformativeScreenshot="f8479b9f5c2f47664c5d486fa7e49270.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/U-60x9-g306ePfYmtWMfZw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                     <uix:TargetAnchorable.PointOffset>
@@ -1182,7 +1182,7 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </uix:NClick>
-                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Início de vigência'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NTypeInto_40" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Início de vigência'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_40" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NTypeInto.Target>
                                   <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="m2lQL37Yo0SGbWrOcJKPdA" DesignTimeRectangle="88, 688, 400, 32" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Documento_InicioVigencia' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_InicioVigencia' tag='INPUT' type='text' class='form-control datePic  ' aaname='Início de vigência' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b10ab2db-16e3-4d46-97f6-d28bf14fb6dd" InformativeScreenshot="e6e6192657304b329b61fb8d19c138ce.jpg" IsResponsive="True" Reference="wDxsdArj_UCOxmuTMXwNCw/RxHrJ1Wct0e4CdzFLmv8yQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                     <uix:TargetAnchorable.Anchors>
@@ -1216,7 +1216,7 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </uix:NTypeInto>
-                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Término vigência'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NTypeInto_41" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Término vigência'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_41" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NTypeInto.Target>
                                   <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="qigARVabGUm4L5wwdSo8jw" DesignTimeRectangle="518, 688, 257, 32" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Documento_TerminoVigencia' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_TerminoVigencia' tag='INPUT' type='text' class='form-control datePic  ' aaname='Término vigência' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="5f44ae2f-99ca-4d21-80eb-0c45c7ddf42c" InformativeScreenshot="b5798f8273d50714063ab5ddcd69e6a1.jpg" IsResponsive="True" Reference="wDxsdArj_UCOxmuTMXwNCw/NUUwv7ykFUGH6QR_bvgbag" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                     <uix:TargetAnchorable.Anchors>
@@ -1250,7 +1250,7 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </uix:NTypeInto>
-                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Data de emissão'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NTypeInto_42" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Data de emissão'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_42" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NTypeInto.Target>
                                   <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="ooBebil50UeG4_ICV9KFCw" DesignTimeRectangle="805, 688, 256, 32" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Documento_DataEmissao' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_DataEmissao' tag='INPUT' type='text' class='form-control datePic  ' aaname='Data de emissão' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="1f26aaca-c8a0-466f-b48d-346839cb465e" InformativeScreenshot="25917031f4555731434a1969f9b79f18.jpg" IsResponsive="True" Reference="wDxsdArj_UCOxmuTMXwNCw/PhUBqrbDeEyAEoSY9jLjUg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                     <uix:TargetAnchorable.Anchors>
@@ -1284,7 +1284,7 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </uix:NTypeInto>
-                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Nº endosso'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NTypeInto_43" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Nº endosso'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_43" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NTypeInto.Target>
                                   <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="KcktBPuinkW4EslcVgwbbg" DesignTimeRectangle="88, 841, 257, 32" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Documento_Endosso' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_Endosso' tag='INPUT' type='text' class='form-control  ' aaname='Nº endosso' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="5ecfb027-b76a-4273-87ae-ec7ecaa254f4" InformativeScreenshot="b39dd7f50a1cc78066b0b6d0248c813c.jpg" IsResponsive="True" Reference="wDxsdArj_UCOxmuTMXwNCw/5i-bsWzGXE-xPtV6NDOf8w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                     <uix:TargetAnchorable.Anchors>
@@ -1319,7 +1319,7 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </uix:NTypeInto>
-                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Gravar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NClick_129" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Gravar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_129" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NClick.Target>
                                   <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="YqQM16y8hEuq6ZAuzAbDaA" DesignTimeRectangle="904, 837, 112, 38" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='BtGravar' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='BtGravar' tag='BUTTON' type='button' class='btn' aaname='Gravar' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='GRAVAR' /&gt;" Guid="a1fd7e9b-a4bb-40a1-b4d1-7bd39f2767b0" InformativeScreenshot="f93fb566e0eb770f25201f0732763d81.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/5Rp5AWiR1Eyy_dwy1sccVg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                     <uix:TargetAnchorable.PointOffset>
@@ -1333,9 +1333,9 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </uix:NClick>
-                              <uix:NCheckState DisplayName="Check App State 'Não(1)'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="688,3597" sap2010:WorkflowViewState.IdRef="NCheckState_9" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                              <uix:NCheckState DisplayName="Check App State 'Não(1)'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,3975" sap2010:WorkflowViewState.IdRef="NCheckState_9" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                 <uix:NCheckState.IfExists>
-                                  <Sequence DisplayName="Destino aparece" sap:VirtualizedContainerService.HintSize="686,873" sap2010:WorkflowViewState.IdRef="Sequence_29">
+                                  <Sequence DisplayName="Destino aparece" sap:VirtualizedContainerService.HintSize="650,873" sap2010:WorkflowViewState.IdRef="Sequence_29">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1468,13 +1468,13 @@
                                   </Sequence>
                                 </uix:NCheckState.IfExists>
                                 <uix:NCheckState.IfNotExists>
-                                  <Sequence DisplayName="Destino não aparece" sap:VirtualizedContainerService.HintSize="686,2388" sap2010:WorkflowViewState.IdRef="Sequence_30">
+                                  <Sequence DisplayName="Destino não aparece" sap:VirtualizedContainerService.HintSize="650,2766" sap2010:WorkflowViewState.IdRef="Sequence_30">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Dados complementares'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_202" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Dados complementares'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_202" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="BQmXiCyfDESMg6D2wEKiyw" DesignTimeRectangle="116, 409, 1764, 36" DesignTimeScaleFactor="1" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl parentid='DadosComplementares_Box' tag='H2' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl parentid='DadosComplementares_Box' tag='H2' type='' class='' aaname=' ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Dados complementares' /&gt;" Guid="2fdf08d1-a367-4a4e-b804-64ec385fe280" InformativeScreenshot="3dd9fb0b40f8da3e37923080dc0a307f.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/a5wgMakSbkyrUpY-JbJp3g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1485,10 +1485,11 @@
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Qtde de vidas'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_57" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Qtde de vidas'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NTypeInto_57" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NTypeInto.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="UmIrYInYfUC6NistXpnmdA" DesignTimeRectangle="725, 504, 251, 32" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Documento_QtdeVidas' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_QtdeVidas' tag='INPUT' type='text' class='form-control  ' aaname='Qtde de vidas' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ec0d30c1-ec60-455a-a827-c0a82f57e7ed" InformativeScreenshot="67c60fd3c4d236707be54f123f0f60d1.jpg" IsResponsive="True" Reference="wDxsdArj_UCOxmuTMXwNCw/QDbSk6sd2kyWwmDTWe4VPw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.Anchors>
@@ -1519,10 +1520,11 @@
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NTypeInto>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Prêmios'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_203" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Prêmios'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_203" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="dpObMF0Ax0Cv9po3s59jrA" DesignTimeRectangle="116, 528, 1779, 36" DesignTimeScaleFactor="1" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl parentid='Premios_Box' tag='H2' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl parentid='Premios_Box' tag='H2' type='' class='' aaname=' ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Prêmios' /&gt;" Guid="a55c2278-33b0-4d8e-b020-24f291e223e4" InformativeScreenshot="8bc3e6c3f4efd249c1adbf7415abadbc.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/2QDGw09J7U-qYCQ02v8qQg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1536,7 +1538,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '×'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_204" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '×'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_204" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="PHiiAODWfkiSWCiq1MXj3Q" DesignTimeRectangle="159, 350, 751, 30" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl aria-role='textbox' parentid='DIVDocumento_MeioPagto' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl aria-role='textbox' parentid='DIVDocumento_MeioPagto' tag='SPAN' type='' class='select2-selection__rendered' aaname='' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='×' /&gt;" Guid="60ca5647-b34a-4b65-80f6-5a055147014a" InformativeScreenshot="237300f3d745796dbd484044cf4cbd7e.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/PyIeEwmUa0WfI2kWMaavXg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1550,7 +1552,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'BOLETO'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_205" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'BOLETO'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_205" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="gSUamJTCz0-bCpmkgg6lNg" DesignTimeRectangle="154, 465, 761, 30" DesignTimeScaleFactor="1" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl aria-role='treeitem' idx='3' tag='LI' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl aria-role='treeitem' type='' tag='LI' class='select2-results__option' aaname='BOLETO' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='BOLETO' /&gt;" Guid="2fcafb0a-ebd4-4b09-b123-eb04f7c04b07" InformativeScreenshot="394c8bd1804768fa508e048e51b19045.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/a1BweuMit0213leTeDM4RQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1564,7 +1566,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <If sap:VirtualizedContainerService.HintSize="652,369" sap2010:WorkflowViewState.IdRef="If_1">
+                                    <If sap:VirtualizedContainerService.HintSize="616,369" sap2010:WorkflowViewState.IdRef="If_1">
                                       <If.Condition>
                                         <InArgument x:TypeArguments="x:Boolean">
                                           <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_115" xml:space="preserve">dadosKit != null
@@ -1628,7 +1630,7 @@
                                         </Sequence>
                                       </If.Else>
                                     </If>
-                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Data venc. 1a. parcela'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_62" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Data venc. 1a. parcela'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NTypeInto_62" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NTypeInto.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="NvJaPQ503USnHSyu0UxoUg" DesignTimeRectangle="153, 484, 234, 32" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Documento_DataVencPrimeira' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_DataVencPrimeira' tag='INPUT' type='text' class='form-control datePic  ' aaname='Data venc. 1a. parcela' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="59677598-a702-4744-b06b-771add5fffca" InformativeScreenshot="6c97bb94fba88eeb2f0d3196f9d227ce.jpg" IsResponsive="True" Reference="wDxsdArj_UCOxmuTMXwNCw/wT0Xz3H0p0uwklT0z-OQoQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.Anchors>
@@ -1662,7 +1664,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NTypeInto>
-                                    <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="value" DisplayName="Get Attribute '% com. base'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_2" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="value" DisplayName="Get Attribute '% com. base'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_2" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NGetAttributeGeneric.Result>
                                         <OutArgument x:TypeArguments="x:String">
                                           <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_6">percComBase</CSharpReference>
@@ -1683,7 +1685,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NGetAttributeGeneric>
-                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '% com. final'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_59" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '% com. final'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NTypeInto_59" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NTypeInto.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="ugYmWvEpsU294QqVnQXtjw" DesignTimeRectangle="1402, 464, 168, 32" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_PercComissao' tag='INPUT' type='text' class='form-control ' aaname='% com. final' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="9be5cd3f-cab8-4a19-b910-e66883551e29" InformativeScreenshot="1e009724f0d49e4f1e39cc69113fb09f.jpg" IsResponsive="True" Reference="wDxsdArj_UCOxmuTMXwNCw/uAUMkS_1t06LUR2Q2eg2ZQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.Anchors>
@@ -1714,7 +1716,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NTypeInto>
-                                    <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="WriteLine_2">
+                                    <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="WriteLine_2">
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -1724,7 +1726,7 @@
                                         <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_82">"Cadastro Valor=" + (dadosKit.ContainsKey("Valor") ? dadosKit["Valor"].ToString() : "SEM CHAVE")</CSharpValue>
                                       </InArgument>
                                     </WriteLine>
-                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '0,00'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_60" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '0,00'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,246" sap2010:WorkflowViewState.IdRef="NTypeInto_60" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NTypeInto.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="bqWHqc-trUGsT-0PyjvN9Q" DesignTimeRectangle="1204, 462, 234, 32" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Documento_PremioLiqDesc' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_PremioLiqDesc' tag='INPUT' type='text' class='form-control ' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="10f7dded-a1ff-4673-b15f-9c5f6d53cfb8" InformativeScreenshot="5935e97199a4db0640f3b2a21b543e12.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/Djwu_unUykuZ898h6o5yUw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1749,26 +1751,24 @@
                                       </uix:NTypeInto.VerifyOptions>
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NTypeInto>
-                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'IOF'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_63" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'IOF'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,246" sap2010:WorkflowViewState.IdRef="NTypeInto_63" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NTypeInto.EmptyFieldMode>
                                         <InArgument x:TypeArguments="uix:NEmptyFieldMode">
                                           <CSharpValue x:TypeArguments="uix:NEmptyFieldMode" sap2010:WorkflowViewState.IdRef="CSharpValue`1_86">UiPath.UIAutomationNext.Enums.NEmptyFieldMode.MultiLine</CSharpValue>
                                         </InArgument>
                                       </uix:NTypeInto.EmptyFieldMode>
                                       <uix:NTypeInto.Target>
-                                        <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" DesignTimeRectangle="1204, 750, 102, 32" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Documento_PercIof' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_PercIof' tag='INPUT' type='text' class='form-control ' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="05d065b5-4b58-4360-9ed6-17c87fa8c523" InformativeScreenshot="c65741e34848dfe7e2c135a15668ccc6.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                        <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" DesignTimeRectangle="1186, 736, 102, 32" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento_PercIof' tag='INPUT' type='text' class='form-control ' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7045ccbf-327b-4b00-9602-11176a0345d6" InformativeScreenshot="bc6431baec6f6eb59301ff4b6af526b5.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.Anchors>
-                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                              <uix:Target DesignTimeRectangle="1006, 755, 168, 19" ElementType="Text" FullSelectorArgument="&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl idx='3' parentid='camposPremio' tag='P' /&gt;" FuzzySelectorArgument="&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl type='' parentid='camposPremio' tag='P' class='mt-4 label' aaname='                                                                 IOF                                                             ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='IOF' /&gt;" Guid="b0095e18-8e78-48b9-9899-8606295775b7" SearchSteps="FuzzySelector" />
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                              <uix:Target DesignTimeRectangle="988, 740, 168, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl type='' parentid='camposPremio' tag='P' class='mt-4 label' aaname='                                                                 Tributos                                                             ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Tributos' /&gt;" Guid="6f7897fa-5559-45b1-b658-f4d648e856ea" SearchSteps="FuzzySelector" />
                                             </scg:List>
                                           </uix:TargetAnchorable.Anchors>
-                                          <uix:TargetAnchorable.PointOffset>
-                                            <uix:PointOffset />
-                                          </uix:TargetAnchorable.PointOffset>
                                         </uix:TargetAnchorable>
                                       </uix:NTypeInto.Target>
                                       <uix:NTypeInto.Text>
@@ -1788,11 +1788,12 @@
                                       </uix:NTypeInto.VerifyOptions>
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NTypeInto>
-                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '0,00'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NTypeInto_64" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '0,00'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NTypeInto_64" InteractionMode="SameAsCard" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NTypeInto.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" CVScreenId="f13aa17e-8d37-4fee-8477-d4810356c8bc" CvElementArea="1317, 674, 106, 35" CvType="InputBox" DesignTimeRectangle="1319, 676, 102, 32" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Documento_Iof' tag='INPUT' /&gt;" Guid="d6a1f8d5-6554-4bc0-a025-7ccde131e360" InformativeScreenshot="227b136f4a4f0cd1cc7f97a447a9a4c4.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
                                       </uix:NTypeInto.Target>
@@ -1823,7 +1824,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NTypeInto>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Gravar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_206" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Gravar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_206" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" DesignTimeRectangle="904, 863, 112, 38" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='BtGravar' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='BtGravar' tag='BUTTON' type='button' class='btn' aaname='Gravar' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='GRAVAR' /&gt;" Guid="18ee3f91-b273-4aa8-ab58-70b8e3e86ec9" InformativeScreenshot="274cb90f02bcda35f5441510f7c2139b.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1837,7 +1838,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'I'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_213" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'I'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194" sap2010:WorkflowViewState.IdRef="NClick_213" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="CEhfYE6hNEmlreU7JfaMyA" DesignTimeRectangle="53, 355, 55, 55" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl parentid='BtAnexar' tag='I' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Documento' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl parentid='BtAnexar' tag='I' type='' class='icon icon-paperclip icon-hc-2x' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="85071f45-620e-45ae-928c-92026db54080" InformativeScreenshot="71258dce264d60d3629d936d55dc32fd.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/PVKWb7kPX0WldOTJX4LdQw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1852,7 +1853,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Carregar Multiplos Arqu…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_214" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Carregar Multiplos Arqu…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194" sap2010:WorkflowViewState.IdRef="NClick_214" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="2HBxLFpBTUWtryD4va1MIA" DesignTimeRectangle="795, 852, 293, 36" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ScanImagem' tag='IFRAME' /&gt;&lt;webctrl id='BtAbrirMultiplus' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ScanImagem' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='BtAbrirMultiplus' tag='BUTTON' type='button' class='btn btn-success btn-raised button-attach right' aaname='Carregar Multiplos Arquivos' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='CARREGAR MULTIPLOS ARQUIVOS' /&gt;" Guid="5610f780-439c-4ee6-8901-bb9ce5e3646a" InformativeScreenshot="9cd4705ba123ec068fab4ca928ba26fa.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/Ids6nfKzLU61hHyfAsjWvg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1867,7 +1868,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Arraste os arquivos ou …'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_212" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Arraste os arquivos ou …'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194" sap2010:WorkflowViewState.IdRef="NClick_212" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="j8NdN5z2kECZNPJEOu4rrQ" DesignTimeRectangle="498, 427, 950, 66" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ScanImagem' tag='IFRAME' /&gt;&lt;webctrl id='ScanImagem' tag='IFRAME' /&gt;&lt;webctrl class='jFiler-input-dragDrop' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ScanImagem' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ScanImagem' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='jFiler-input-dragDrop' tag='DIV' type='' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Arraste os arquivos ou clique nesta área para selecionar' /&gt;" Guid="13a5e3fa-1806-46ea-92d3-d87e3144c255" InformativeScreenshot="7b37da288d155a3d73a702bcb8d5f942.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/hlZc9L9kKUOB4-PT3a7sJA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1882,7 +1883,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Edit'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,246" sap2010:WorkflowViewState.IdRef="NTypeInto_61" InteractionMode="HardwareEvents" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Edit'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,246" sap2010:WorkflowViewState.IdRef="NTypeInto_61" InteractionMode="HardwareEvents" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NTypeInto.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="Z2aD66hCp0CKw3TMTke8zg" DesignTimeRectangle="183, 970, 1492, 15" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1148' /&gt;&lt;wnd ctrlid='1148' /&gt;&lt;wnd ctrlid='1148' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="7260bcc9-5ea7-4004-93bb-88af3d60452f" InformativeScreenshot="ca4f9644d9c1125f0c99673fb4be043f.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/c7jZykTeQUSZ2oX3pBBWGA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1922,7 +1923,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NTypeInto>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '&amp;Abrir'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_207" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '&amp;Abrir'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_207" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" ContentHash="HJjbS1tdU0-W1M6K0_AY6Q" DesignTimeRectangle="1707, 994, 88, 26" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Abrir' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Abrir' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Abrir' /&gt;" Guid="2f712b68-0cb2-4483-ade1-5c078bf099cd" InformativeScreenshot="a64f5fc9a6cb6aa77865b08d63786ef6.jpg" Reference="wDxsdArj_UCOxmuTMXwNCw/50usFP-f9EaFcuvtAzUCFA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1936,14 +1937,14 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="Delay_15">
+                                    <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="Delay_15">
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </Delay>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Voltar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_208" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Voltar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_208" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" DesignTimeRectangle="506, 672, 66, 33" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ScanImagem' tag='IFRAME' /&gt;&lt;webctrl id='ScanImagem' tag='IFRAME' /&gt;&lt;webctrl id='BtVoltar' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ScanImagem' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ScanImagem' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='BtVoltar' tag='INPUT' type='button' class='btn btn-primary btn-sm' aaname='Voltar' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='Voltar' /&gt;" Guid="5d155879-489c-421e-877e-dabb10760fa7" InformativeScreenshot="c21547c3582cbc8c1aefa7cfc522119f.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -1957,7 +1958,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Etiqueta'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_209" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Etiqueta'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_209" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" CVScreenId="b97be82d-9319-4874-9ff5-8f046e3ec0dc" CvElementArea="1859, 206, 23, 22" CvType="CloseButton" DesignTimeRectangle="1864, 202, 13, 29" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='dialog_ScanImagem' tag='SPAN' type='' class='' aaname='×' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='×' /&gt;" Guid="336d712c-9140-4311-8a64-f762be49ecfb" InformativeScreenshot="07828a021a9eca516fdad3a5ed3fdcfd.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.Anchors>
@@ -1973,7 +1974,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Voltar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_210" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Voltar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_210" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" CVScreenId="5bb6b95e-9d5b-4cca-8759-378a9b10778d" CvTextArea="835, 849, 55, 15" CvTextArgument="VOLTAR" CvType="Text" DesignTimeRectangle="796, 837, 108, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Documento' tag='IFRAME' /&gt;&lt;webctrl id='Button1' tag='BUTTON' /&gt;" Guid="3f55fd6f-a835-4030-9d69-0cc0bf6a0645" InformativeScreenshot="3d756c9bedffd67d704978fd158b01c4.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.Anchors>
@@ -1989,7 +1990,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Voltar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="NClick_211" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Voltar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NClick_211" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="14f6356f-a99f-4e7c-88f0-e5be590c42f5" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="jgs.corretor-online.com.br/fastBoot/menuFast.Aspx" DesignTimeRectangle="738, 875, 109, 38" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' /&gt;&lt;webctrl id='Button1' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='ZonaInterna' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='Button1' tag='BUTTON' type='button' class='btn' aaname='Voltar' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='VOLTAR' /&gt;" Guid="45caa699-1e49-498d-a7fa-906ee83111a9" InformativeScreenshot="c0f4686d264c179d60db706c43e15d55.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Corretor On Line' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.PointOffset>
@@ -2003,7 +2004,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NClick>
-                                    <Assign sap:VirtualizedContainerService.HintSize="652,48" sap2010:WorkflowViewState.IdRef="Assign_5">
+                                    <Assign sap:VirtualizedContainerService.HintSize="616,48" sap2010:WorkflowViewState.IdRef="Assign_5">
                                       <Assign.To>
                                         <OutArgument x:TypeArguments="x:Boolean">
                                           <CSharpReference x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpReference`1_7">sucesso</CSharpReference>
